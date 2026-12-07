@@ -1,7 +1,7 @@
 /* ✏️ EDIT THESE ✏️ */
 const CONFIG = {
   guestName: "Taral",          // his name
-  hostName: "Your Name",        // your name
+  hostName: "Isha Shah",        // your name
   functionDate: "13th December",
   arrivalDate: "12th December",
   whatsappNumber: "",           // e.g. "919876543210" (country code, no + or spaces). Leave empty to hide the button.
@@ -13,7 +13,8 @@ const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
 
 set("guestName", CONFIG.guestName); set("guestName2", CONFIG.guestName);
 set("hostName", CONFIG.hostName);
-set("funcDate", CONFIG.functionDate); set("d13", CONFIG.functionDate); set("d12", CONFIG.arrivalDate);
+set("funcDate", CONFIG.functionDate); set("d13", CONFIG.functionDate); set("d13b", CONFIG.functionDate);
+set("d12", CONFIG.arrivalDate); set("arriveDate", CONFIG.arrivalDate); set("leaveDate", CONFIG.functionDate);
 
 const reply = $("replyLink");
 if (CONFIG.whatsappNumber) {
